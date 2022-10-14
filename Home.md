@@ -4,7 +4,7 @@ API routes that allow users to interact with the database.
 ## [Database Schema](https://github.com/AuchnotOuch/API-Project/wiki/Database-Schema)
 
 The design and structure of Al's BnB database.
-## Feature List
+## [Feature List](https://github.com/AuchnotOuch/API-Project/wiki/Feature-List)
 
 The different features the app provides to users.
 ## Redux Store Shape
