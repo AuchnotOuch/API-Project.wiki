@@ -1,5 +1,4 @@
-# Welcome to the Al's BnB wiki!
-***
+
 ## API Documentation
 ***
 API routes that allow users to interact with the database.
