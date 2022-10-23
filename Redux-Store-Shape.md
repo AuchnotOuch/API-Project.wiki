@@ -36,20 +36,4 @@ store = {
             ReviewImages: [imagesData],
         },
     },
-    spotBookings: {
-        [bookingId]: {
-            bookingData,
-        },
-        optionalOrderedList: [],
-    },
-    userBookings: {
-        [bookingId]: {
-            bookingData,
-            Spot: {
-                spotData,
-            },
-        },
-        optionalOrderedList: [],
-    },
-};
 ```
