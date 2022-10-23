@@ -7,11 +7,6 @@
 * Upon landing on site, anyone can see spots available around the world to book.
 * Users can select a spot and view images and reviews for that spot.
 * Users can create a spot and add images of the spot.
-# Bookings
-* Users can book a spot with a few simple clicks.
-* Users can edit and cancel a booking.
-* Users can view all their current bookings.
-* Spot owners can view all user bookings for their spots
 # Reviews
 * Users can provide reviews with stars and images for a spot.
 * Users can edit and delete a review.
